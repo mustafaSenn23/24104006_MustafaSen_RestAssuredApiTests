@@ -1,0 +1,5 @@
+{
+  "userId": 2,
+  "title": "Dosyadan gelen başlık",
+  "body": "Bu istek gövdesi src/test/resources/payloads/new-post.json dosyasından okunur."
+}
